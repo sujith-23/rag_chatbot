@@ -288,7 +288,7 @@ def ask_rag(question: str) -> dict:
 
     # Call Groq LLM
     response = groq_client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-20b",
         messages=messages,
         temperature=0.2
     )
