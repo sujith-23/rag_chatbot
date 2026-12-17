@@ -7,3 +7,4 @@ python-dotenv==1.2.2
 pydantic==2.13.4
 streamlit==1.61.1
 chromadb
+tokenizers>=0.21.0,<1.0.0
